@@ -13,12 +13,13 @@ Najprv otvor **Overview** – červený alebo oranžový riadok väčšinou povi
 - **Camera → Reconnect**.
 - Pomôže aj vypnúť a zapnúť fotoaparát.
 
-**Živý obraz je tmavý (s bleskom)**
-- S nastavením pre blesk (napr. Indoor 1/125 · f/8 · ISO 400) fotoaparát ukazuje obraz bez blesku – v miestnosti tmavý.
-  Fotky s bleskom sú v poriadku.
-- V **Camera → Advanced** nechaj zapnuté **Live view always bright** – LUMIA obraz na obrazovke zosvetlí sama
-  (fotky sa tým nemenia).
-- Na M50 môžeš v menu fotoaparátu vypnúť aj **Expo. simulation** (simulácia expozície).
+**Živý obraz je tmavý (s bleskom) a fotoaparát nezaostrí**
+- S nastavením pre blesk (napr. Indoor 1/125 · f/8 · ISO 400) fotoaparát ukazuje obraz bez blesku – v miestnosti tmavý,
+  a pri tmavom obraze nevie zaostriť.
+- Volič fotoaparátu daj na **M** a v **Camera → Advanced** nechaj zapnuté **Live view always bright**. LUMIA potom pre živý
+  obraz zdvihne na fotoaparáte ISO, potom otvorí clonu a nakoniec predĺži čas (najviac 1/30). Na stránke Camera to vidíš
+  ako „Live view: ISO … · f/… · 1/…“.
+- Pred každou fotkou sa vrátia hodnoty pre fotku (ovládače na stránke Camera), takže fotky s bleskom sú ako predtým.
 
 **Fotky sú rozmazané**
 - Pri zamknutom ostrení (napr. 2000D) zopakuj **Focus the scene** s človekom na mieste hostí.
