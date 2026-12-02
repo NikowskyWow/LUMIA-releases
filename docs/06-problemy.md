@@ -8,9 +8,17 @@ Najprv otvor **Overview** – červený alebo oranžový riadok väčšinou povi
 
 **Canon sa nenájde („no camera found“)**
 - Je fotoaparát zapnutý a USB kábel zasunutý na oboch stranách? Skús iný USB port.
-- Zatvor iné programy, ktoré môžu fotoaparát používať (napr. *Canon EOS Utility*) – fotoaparát vie naraz používať len jeden program.
+- Zatvor iné programy, ktoré môžu fotoaparát používať (napr. *Canon EOS Utility*, *Fotky*, okno *Importovať* od Windows) –
+  fotoaparát vie naraz používať len jeden program. LUMIA to vtedy napíše na stránke Camera aj v Overview.
 - **Camera → Reconnect**.
 - Pomôže aj vypnúť a zapnúť fotoaparát.
+
+**Živý obraz je tmavý (s bleskom)**
+- S nastavením pre blesk (napr. Indoor 1/125 · f/8 · ISO 400) fotoaparát ukazuje obraz bez blesku – v miestnosti tmavý.
+  Fotky s bleskom sú v poriadku.
+- V **Camera → Advanced** nechaj zapnuté **Live view always bright** – LUMIA obraz na obrazovke zosvetlí sama
+  (fotky sa tým nemenia).
+- Na M50 môžeš v menu fotoaparátu vypnúť aj **Expo. simulation** (simulácia expozície).
 
 **Fotky sú rozmazané**
 - Pri zamknutom ostrení (napr. 2000D) zopakuj **Focus the scene** s človekom na mieste hostí.
@@ -22,6 +30,14 @@ Najprv otvor **Overview** – červený alebo oranžový riadok väčšinou povi
 
 **Fotky sú tmavé alebo svetlé**
 - Indoor/Outdoor podľa miesta; pri blesku skús clonu (Av) o krok vyššie alebo nižšie.
+
+## Layout
+
+**Overview hlási, že nie je layout, hoci je zapnutý**
+- Layout musí mať aspoň jedno **miesto na fotku**. Layout len s rámikom (overlay) hostia použiť nemôžu – v zozname
+  layoutov má značku **No photo**.
+- Otvor **Layouts**, vyber layout a ťukni **+ Photo**. Vo vrstvách (Layers) daj **Overlay** nad **Photo 1**, aby bol
+  rámik nad fotkou.
 
 ## Tlač
 
