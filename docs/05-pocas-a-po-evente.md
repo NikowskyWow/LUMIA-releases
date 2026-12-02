@@ -1,0 +1,92 @@
+# 5. Počas a po evente
+
+[← Obsah](README.md)
+
+## Čo zažije hosť
+
+| | |
+|---|---|
+| ![Úvod](images/host-01-start.jpg) | **1. Úvod** – hosť ťukne na obrazovku. Vpravo dole je galéria. |
+| ![Výber layoutu](images/host-02-layout.jpg) | **2. Výber layoutu** – len ak je zapnutých viac layoutov. |
+| ![Záber](images/host-03-zaber.jpg) | **3. Živý obraz** – hostia sa postavia do záberu a ťuknú na veľké tlačidlo. |
+| ![Odpočet](images/host-04-odpocet.jpg) | **4. Odpočet** a fotka. Pri layoute s viacerými fotkami sa opakuje. |
+| ![Schválenie](images/host-05-schvalenie.jpg) | **5. Páči sa vám fotka?** – **Áno** alebo **Znova** (podľa nastavenia *Photo approval*). |
+| ![Výsledok](images/host-06-vysledok.jpg) | **6. Hotová fotka** – tlač, e-mail, QR kód, AI štýly, pozadie. **Hotovo** vráti booth na úvod. |
+
+Na hotovej fotke:
+
+- **QR kód** – hosť si naskenuje a stiahne fotku do mobilu.
+- **E-mail** – hosť napíše adresu, fotky prídu mailom.
+- **Tlač** – počet kópií, tlačí sa hneď.
+- **AI štýly** – hosť vyberie jeden alebo viac štýlov, každý vznikne ako nová verzia fotky.
+- **Pozadie** – hosť vyberie pozadia, ľudia sa vystrihnú a dajú na nové pozadie.
+
+| | |
+|---|---|
+| ![QR kód](images/host-07-qr.jpg) | ![AI štýly](images/host-10-ai.jpg) |
+| ![Pozadie](images/host-11-pozadie.jpg) | ![Tlač](images/host-09-tlac.jpg) |
+
+Keď sa obrazovky nikto nedotkne, booth sa sám vráti na úvod (nastavenie *Back to the start*).
+
+## Galéria
+
+Tlačidlo galérie je na úvodnej obrazovke vpravo dole. Hostia v nej vidia všetky fotky eventu.
+
+![Galéria](images/host-12-galeria.jpg)
+
+- Ťuknutím na fotku sa otvorí rovnaká obrazovka ako po fotení (tlač, e-mail, QR…) so šípkami na ďalšie fotky.
+- **Vybrať** → označ fotky (alebo **Označiť všetko**) → **Poslať e-mailom** – viac fotiek naraz na jednu adresu.
+
+![Výber fotiek v galérii](images/host-13-galeria-vyber.jpg)
+
+**Mazanie fotiek** môže len obsluha: **Booth → Open gallery (with delete)**.
+
+## Kontrola počas eventu
+
+Na **Overview** je hore karta aktívneho eventu, ktorá sa mení živo:
+
+![Overview – maily a SmugMug](images/admin-overview.jpg)
+
+- **E-mails** – koľko mailov je odoslaných, koľko čaká (napr. bez internetu) a koľko zlyhalo.
+- **SmugMug** – koľko fotiek eventu je už na SmugMugu z celkového počtu.
+
+Ťuknutím na kartu sa otvorí podrobný prehľad.
+
+### Maily hostí
+
+**Sharing → Guests' e-mails** (dole na stránke):
+
+![Maily hostí](images/admin-sharing-maily.jpg)
+
+- Hore vyber event a filter **All / Sent / Waiting / Failed**.
+- Pri každom maile vidíš adresu, stav, čas a náhľady fotiek.
+- **Send again** – pošle mail znova (napr. hosť hovorí, že mu neprišiel – skontroluj aj spam).
+- **Fix address** – hosť sa pomýlil v adrese → oprav ju → **Save and send**.
+- **Delete** – odstráni mail zo zoznamu.
+
+Maily, ktoré **čakajú**, sa pošlú samé, keď je internet späť – nemusíš nič robiť.
+Adresy hostí sa samé zmažú **7 dní** po poslednej fotke eventu.
+
+### SmugMug
+
+**SmugMug → Active event**:
+
+![Priebeh nahrávania](images/admin-smugmug-priebeh.jpg)
+
+- Veľký pás: koľko fotiek eventu je na SmugMugu (napr. `142 / 150`).
+- Menší pás: fotka, ktorá sa práve nahráva, v percentách.
+- **Upload queue** – čo sa nahráva, čo čaká a čo zlyhalo. Pri zlyhanej fotke ťukni **Retry**.
+
+## Po evente
+
+1. Na **Overview** skontroluj, že **nič nečaká** – maily aj SmugMug. Ak áno, nechaj booth zapnutý s internetom, kým sa to dokončí.
+2. Fotky sú v počítači v priečinku **Obrázky → LUMIA → `RRRR-MM-DD Názov eventu`**
+   (cesta je aj v **System → Photos (backup) → Open folder**):
+   - `1 Finálne` – hotové fotky (layouty), `0001.jpg`, `0002.jpg`… AI verzie ako `0001 AI.jpg`,
+   - `2 Raw` – jednotlivé zábery z fotoaparátu,
+   - `3 AI` – AI obrázky,
+   - `4 Pozadie` – fotky s vymeneným pozadím,
+   - `Štatistiky.html` – prehľad eventu (počet sedení, tlačí, mailov…).
+3. Priečinok skopíruj na zálohu (externý disk) – LUMIA nič neprepisuje ani nemaže.
+
+[← Zdieľanie a tlač](04-zdielanie-a-tlac.md) · [Ďalej: Keď niečo nejde →](06-problemy.md)

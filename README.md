@@ -8,3 +8,5 @@ Installers and update files for **LUMIA**, a Windows photobooth app. The source 
 - LUMIA is in BETA until version 1.0.0.
 
 What changed in each version is in the release notes and in the update dialog in the app.
+
+📖 **[Manuál pre operátora (slovensky)](docs/README.md)** – príprava eventu, fotoaparát, zdieľanie, tlač a riešenie problémov.
