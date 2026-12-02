@@ -45,6 +45,8 @@ Zmeny sa ukladajú hneď.
 - Prvky posúvaš a zväčšuješ prstom. Zmeny sa ukladajú samé (**Auto-save on**).
 
 > Tip: Rámik s menami a dátumom priprav ako PNG s priehľadným stredom v rovnakom pomere ako layout a vlož ho cez **+ Overlay**.
+> Hotové fotky sa ukladajú s dlhšou stranou **3000 px** (4×6" = 3000×2000), preto rámik rob aspoň **3000 px** na dlhšej strane –
+> menší sa zväčší a bude mäkší.
 
 ## Booth – správanie pre hostí
 
