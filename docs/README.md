@@ -24,6 +24,10 @@ Nie je to technický manuál – stačí vedieť ovládať počítač s dotykovo
 - Na obrazovke boothu **ťukni 3× do ľavého horného rohu** (alebo stlač **Esc** na klávesnici).
 - Ak je nastavený PIN, zadaj ho.
 - Späť k hosťom sa vrátiš tlačidlom **Back to booth** vľavo dole.
+- Nad ním sú tlačidlá:
+  - **Window** – LUMIA bude v normálnom okne s lištou Windows (dá sa posunúť, minimalizovať a pracovať v inom programe).
+    **Fullscreen** vráti celú obrazovku. Po reštarte je LUMIA vždy na celú obrazovku.
+  - **Exit** – zatvorí LUMIA. Ak ešte čakajú maily alebo nahrávanie, povie koľko – pošlú sa po ďalšom spustení.
 
 V nastaveniach je vľavo menu. Prvá stránka **Overview** ti povie, či je booth pripravený pre hostí –
 začni vždy tam.
