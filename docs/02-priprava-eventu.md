@@ -6,10 +6,10 @@
 
 Každá akcia (svadba, firemný večierok…) je v LUMIA samostatný **event**. Fotky každého eventu sú v samostatnom priečinku.
 
-1. **Events → New event** → napíš názov, napr. `Svadba Anna & Peter` → **Create**.
+1. **Events → New event** → napíš názov, napr. `Svadba Anna & Peter`, vedľa vyber **dátum akcie** (predvolene dnes) → **Create**.
 2. Nový event sa hneď stane **aktívnym** – booth fotí do neho. Aktívny event vidíš vpravo hore na každej stránke nastavení.
-3. Ak je LUMIA prihlásená do SmugMugu, vznikne automaticky aj **album na SmugMugu** (pri evente uvidíš „☁ SmugMug“).
-   Ak album nevznikol, ťukni pri evente **☁ Link**.
+3. Ak je LUMIA prihlásená do SmugMugu, vznikne automaticky aj **galéria na SmugMugu** s názvom `MMDD_Názov`
+   (napr. `1202_Svadba Anna & Peter`; pri evente uvidíš „☁ SmugMug“). Ak nevznikla, ťukni pri evente **☁ Link**.
 
 Pri novom evente sa fotoaparát vždy prepne na preset **Indoor** (pozri [Fotoaparát](03-fotoaparat.md)).
 
@@ -29,7 +29,8 @@ Zmeny sa ukladajú hneď.
 ![Zoznam eventov](images/admin-events-zoznam.jpg)
 
 - **Set Active** – booth bude fotiť do tohto eventu.
-- **Rename** – premenuje event aj jeho priečinok s fotkami.
+- **Edit** – zmení názov a dátum eventu. Premenuje sa aj priečinok s fotkami a galéria na SmugMugu
+  (jej adresa ostane rovnaká, QR kódy a odkazy v poslaných mailoch fungujú ďalej).
 - **Delete** – zmaže event zo zoznamu. Pred zmazaním si skontroluj, že máš fotky zálohované.
 
 ## Layouty – ako vyzerá hotová fotka

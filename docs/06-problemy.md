@@ -22,7 +22,10 @@ Najprv otvor **Overview** – červený alebo oranžový riadok väčšinou povi
 - Pred každou fotkou sa vrátia hodnoty pre fotku (ovládače na stránke Camera), takže fotky s bleskom sú ako predtým.
 
 **Fotky sú rozmazané**
-- Pri zamknutom ostrení (napr. 2000D) zopakuj **Focus the scene** s človekom na mieste hostí.
+- Pri zamknutom ostrení (napr. 2000D, 100D) zopakuj **Focus the scene** s človekom na mieste hostí.
+
+**Fotoaparát počas živého obrazu stále doostruje (bzučí), hoci je ostrenie zamknuté**
+- V menu fotoaparátu, záložka Live View, nastav **Continuous AF: Disable** a znova ťukni **Focus the scene**.
 - Pri M50 skontroluj, či je ostrenie **Automatic** alebo **Every shot**.
 
 **Zlé farby (žltí, zelení ľudia)**

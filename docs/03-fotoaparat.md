@@ -65,8 +65,10 @@ Najpresnejší spôsob, keď je na mieste zvláštne svetlo:
 
 - **Automatic** – LUMIA vyberie sama podľa fotoaparátu (odporúčané).
   - Novšie fotoaparáty (napr. **M50**) ostria pred každou fotkou (**Every shot**).
-  - Staršie zrkadlovky (napr. **2000D**) majú ostrenie **zamknuté** (**Locked**), lebo ich automatické ostrenie
+  - Staršie zrkadlovky (napr. **2000D**, **100D**) majú ostrenie **zamknuté** (**Locked**), lebo ich automatické ostrenie
     v boothe nefunguje spoľahlivo.
+- **Pri zamknutom ostrení raz v menu fotoaparátu:** záložka Live View → **Continuous AF: Disable**. Inak fotoaparát
+  počas živého obrazu stále doostruje. Fotoaparát si to pamätá; niektoré (napr. 100D) to LUMIA nevie vypnúť sama.
 - **Focus the scene** – keď je ostrenie zamknuté, použi ho pri príprave:
   1. Niekto sa postaví tam, kde budú hostia.
   2. Ťukni **Focus the scene**. Po 5-sekundovom odpočte fotoaparát zaostrí a urobí skúšobnú fotku.
