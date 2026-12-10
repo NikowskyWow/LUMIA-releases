@@ -29,6 +29,22 @@ LUMIA sama **nič nesťahuje ani neinštaluje**. Keď vyjde nová verzia, ponúk
 
 ![Aktualizácie](images/admin-updates.jpg)
 
+## Výkonný režim
+
+**System → Performance → Performance mode** (od verzie 1.8, predvolene zapnuté).
+
+Kým LUMIA beží, prepne Windows na **Najvyšší výkon**, aby procesor nespomaľoval kvôli šetreniu energie.
+Pri pomalom procesore sa fotky a AI dlhšie pripravujú a LUMIA občas na chvíľu zamrzne.
+Keď LUMIA zatvoríš, Windows sa vráti na to, čo mal nastavené predtým.
+
+- Pod prepínačom vidíš, aký režim má Windows práve teraz („Windows power mode now: Best performance“).
+- Niektoré stolné počítače režimy napájania nemajú. Vtedy LUMIA nič nemení a prepínač sa nedá zapnúť.
+- Notebook nech je počas eventu **na nabíjačke** – na batérii šetrí energiu aj tak.
+- Program výrobcu notebooku (Lenovo Vantage, Dell Power Manager, HP Command Center, MyASUS…) vie výkon
+  obmedziť po svojom. Ak ho počítač má, prepni ho na **Výkon / Performance**.
+
+![Výkonný režim](images/admin-system-vykon.jpg)
+
 ## Presun nastavení na iný booth
 
 Keď pripravuješ ďalší booth, nemusíš všetko nastavovať znova.

@@ -84,6 +84,9 @@ PIN sa nedá obnoviť priamo na boothe. Ak ho nepoznáš, kontaktuj toho, kto bo
 
 Zatvor a znova spusti LUMIA. Fotky, maily aj fronty sú uložené a pokračujú tam, kde skončili.
 
+Ak LUMIA často na chvíľu zamrzne alebo AI trvá dlho, skontroluj, či je notebook na nabíjačke a či je zapnutý
+**System → Performance mode** (viac v kapitole [Inštalácia](01-instalacia.md#výkonný-režim)).
+
 ## Nahlásenie problému
 
 **Diagnostics** – tu je názov tohto boothu a záznam o tom, čo sa dialo.

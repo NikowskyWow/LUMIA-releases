@@ -20,6 +20,7 @@ Event: ______________________________ Dátum: ____________ Booth: ____________
 - [ ] Biela farba z papiera (**Calibrate with a white paper**), ak je zvláštne svetlo
 - [ ] Ostrenie: pri 2000D / 100D v menu fotoaparátu **Continuous AF: Disable** a **Focus the scene** s človekom na mieste hostí
 - [ ] **Printing**: správna tlačiareň a papier, skúšobná tlač
+- [ ] Notebook na nabíjačke, **System → Performance mode** zapnutý („Best performance“)
 - [ ] Internet (alebo Wi-Fi boothu) funguje, QR kód sa otvorí v mobile
 - [ ] Skúšobné sedenie od začiatku do konca: fotka → tlač → e-mail → QR
 - [ ] Skúšobné fotky zmazané (**Booth → Open gallery (with delete)**)
