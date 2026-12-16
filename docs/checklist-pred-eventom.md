@@ -8,7 +8,9 @@ Event: ______________________________ Dátum: ____________ Booth: ____________
 - [ ] **Events**: nový event, téma, jazyk hostí, uvítací text
 - [ ] SmugMug album eventu vytvorený (pri evente „☁ SmugMug“)
 - [ ] **Layouts**: zapnuté správne layouty s menami/logom a dátumom
-- [ ] **AI effects** a **Backgrounds**: aktívne len tie, ktoré chceme
+- [ ] **AI a pozadia** (na webe): zapnuté len tie, ktoré chceme, každý efekt má ukážku, kliknuté **Send to booths**
+- [ ] Jedno pozadie pre všetkých: **Booth → Background automatically** zapnuté na každom boothe
+- [ ] Vytlačené ukážky AI efektov (**AI effects → Print previews of all active effects**)
 - [ ] **Sharing**: zdroj QR kódu, text e-mailu, **Send test email** prišiel
 - [ ] **Booth**: odpočet, schvaľovanie fotky, čo môžu hostia, **PIN** (zapísaný: ________ )
 - [ ] Nabité batérie / sieťové adaptéry, USB kábel, papier a páska do tlačiarne, biely papier A4
@@ -22,7 +24,7 @@ Event: ______________________________ Dátum: ____________ Booth: ____________
 - [ ] **Printing**: správna tlačiareň a papier, skúšobná tlač
 - [ ] Notebook na nabíjačke, **System → Performance mode** zapnutý („Best performance“)
 - [ ] Internet (alebo Wi-Fi boothu) funguje, QR kód sa otvorí v mobile
-- [ ] Skúšobné sedenie od začiatku do konca: fotka → tlač → e-mail → QR
+- [ ] Skúšobné sedenie od začiatku do konca: fotka → AI štýl a pozadie (ak ich event má) → tlač → e-mail → QR
 - [ ] Skúšobné fotky zmazané (**Booth → Open gallery (with delete)**)
 - [ ] **Overview**: všetko zelené → **Back to booth**
 

@@ -18,8 +18,12 @@ Na hotovej fotke:
 - **QR kód** – hosť si naskenuje a stiahne fotku do mobilu.
 - **E-mail** – hosť napíše adresu, fotky prídu mailom.
 - **Tlač** – počet kópií, tlačí sa hneď.
-- **AI štýly** – hosť vyberie jeden alebo viac štýlov, každý vznikne ako nová verzia fotky.
-- **Pozadie** – hosť vyberie pozadia, ľudia sa vystrihnú a dajú na nové pozadie.
+- **AI štýly** – hosť vyberie jeden alebo viac štýlov, z každého vznikne AI fotka ako nová verzia (asi 40 sekúnd).
+  Nemusí čakať: tlač si môže objednať vopred a cez QR sa k nej dostane aj neskôr.
+- **Pozadie** – hosť vyberie pozadia, ľudia sa vystrihnú a dajú na nové pozadie. Ak je zapnuté **Background automatically**,
+  pozadie sa pridá samo a hosť dostane len fotku s ním.
+
+Viac v kapitole [AI a pozadia](07-ai-a-pozadia.md#čo-vidí-hosť).
 
 | | |
 |---|---|
@@ -36,6 +40,7 @@ Tlačidlo galérie je na úvodnej obrazovke vpravo dole. Hostia v nej vidia vše
 
 - Ťuknutím na fotku sa otvorí rovnaká obrazovka ako po fotení (tlač, e-mail, QR…) so šípkami na ďalšie fotky.
 - **Vybrať** → označ fotky (alebo **Označiť všetko**) → **Poslať e-mailom** – viac fotiek naraz na jednu adresu.
+- **✨ s číslom** pri fotke – práve sa pre ňu robí toľko AI fotiek.
 
 ![Výber fotiek v galérii](images/host-13-galeria-vyber.jpg)
 

@@ -55,13 +55,15 @@ Nič sa nestratí:
 
 - **Maily** čakajú a pošlú sa samé, keď je internet späť.
 - **SmugMug** nahrá fotky neskôr (aj po reštarte).
-- **QR kód cez SmugMug** – hosť vidí „Pečieme pre vás QR kód“. Po 30 s sa podľa nastavenia *Slow internet*
-  ponúkne e-mail alebo QR na Wi-Fi boothu (pozri [Zdieľanie a tlač](04-zdielanie-a-tlac.md)).
-- **AI efekty** bez internetu nefungujú. **Výmena pozadia** áno.
+- **QR kód cez LUMIA Cloud** – hosť si ho môže naskenovať, ale fotku na stránke uvidí, až keď sa booth pripojí a nahrá ju.
+  Ak internet na mieste nebude vôbec, prepni zdroj na **Booth Wi-Fi** (pozri [Zdieľanie a tlač](04-zdielanie-a-tlac.md#qr-kód-pre-hostí)).
+- **AI efekty** bez internetu nefungujú. Pri krátkom výpadku booth počká najviac minútu a pošle fotku znova.
+- **Výmena pozadia** funguje bez internetu, len ak je na boothe nainštalovaný offline doplnok
+  (pozri [AI a pozadia](07-ai-a-pozadia.md#pozadia-bez-internetu)).
 
 ## QR kód sa neotvorí
 
-- Zdroj **SmugMug**: album musí byť **Unlisted** alebo **Public** (nie *Private*).
+- Zdroj **LUMIA Cloud**: má hosť v mobile internet? Je v **Overview → LUMIA Cloud** booth **Online** a event prepojený?
 - Zdroj **Booth Wi-Fi**: hosť musí byť pripojený na Wi-Fi boothu; skontroluj, či je hotspot zapnutý
   a či si raz povolil **Allow firewall access**.
 
@@ -71,10 +73,12 @@ Nič sa nestratí:
 - **Sharing → Guests' e-mails**: je mail **sent**, **waiting** alebo **failed**? Pri zlej adrese použi **Fix address**.
 - **Send test email** – ak príde chyba, skontroluj heslo aplikácie (Gmail) a nastavenia SMTP.
 
-## AI efekty
+## AI efekty a pozadia
 
-- Je v **AI provider** vložený platný **API key** a má účet u poskytovateľa kredit?
-- Generovanie môže trvať až ~2 minúty, hlavne pri najvyššej kvalite.
+Najčastejšie problémy sú v kapitole [AI a pozadia → Keď niečo nejde](07-ai-a-pozadia.md#keď-niečo-nejde). Najprv skontroluj:
+
+- **Overview → Test internet** – má booth dobré pripojenie?
+- **Overview → AI effects** a **Background change** – sú zelené?
 
 ## PIN do nastavení
 
@@ -95,4 +99,4 @@ Ak LUMIA často na chvíľu zamrzne alebo AI trvá dlho, skontroluj, či je note
   (kedy sa to stalo, čo si robil) tomu, kto booth spravuje.
 - **This device → Save name** – daj každému boothu iný názov (napr. „Booth 1“), aby sa záznamy nepomiešali.
 
-[← Počas a po evente](05-pocas-a-po-evente.md) · [Obsah](README.md)
+[← Počas a po evente](05-pocas-a-po-evente.md) · [Ďalej: AI a pozadia →](07-ai-a-pozadia.md)

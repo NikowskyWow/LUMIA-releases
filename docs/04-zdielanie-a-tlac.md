@@ -21,24 +21,18 @@ Ak je zapnuté **Suggest copies by people** (Booth), LUMIA označí počet podľ
 
 ## QR kód pre hostí
 
-V **Sharing → QR code for guests** vyberieš, kam vedie QR kód. Zapnutý môže byť **len jeden** zdroj:
+V **Sharing → QR code for guests** vyberieš, kam vedie QR kód:
 
 ![QR kód](images/admin-sharing-qr.jpg)
 
 | Zdroj | Kam vedie QR | Čo treba |
 |---|---|---|
-| **SmugMug** | priamo na súbor fotky v plnej kvalite | internet, prihlásený SmugMug, album eventu |
-| **LUMIA Cloud** | stránka fotky v LUMIA Cloud | internet, spárovaný booth a prepojený event |
-| **Booth Wi-Fi** | stránka priamo z boothu | hostia sa najprv pripoja na Wi-Fi boothu (funguje aj bez internetu) |
+| **LUMIA Cloud** (odporúčané) | jedna stránka so všetkými verziami fotky – štandardná, AI aj s pozadím | internet, spárovaný booth a prepojený event |
+| **Booth Wi-Fi (backup)** | rovnaká stránka priamo z boothu | hostia sa najprv pripoja na Wi-Fi boothu (funguje aj bez internetu) |
 
-### SmugMug a pomalý internet
+Pri LUMIA Cloud môže hosť QR naskenovať hneď. Fotka alebo AI fotka, ktorá ešte nie je hotová, sa na stránke ukáže sama.
 
-Kým sa fotka nahráva, hosť vidí **„Pečieme pre vás QR kód“** a QR sa ukáže sám, keď je fotka hore.
-V **Slow internet** nastavíš, čo sa stane, keď to trvá dlhšie ako 30 sekúnd:
-
-- **Keep waiting** – čakať ďalej,
-- **Offer e-mail** – ponúknuť hosťovi e-mail,
-- **Booth Wi-Fi QR** – ukázať QR na Wi-Fi boothu.
+SmugMug už zdrojom QR kódu nie je. Ostáva ako záloha eventu a galéria pre klienta.
 
 ### Booth Wi-Fi
 
@@ -63,7 +57,7 @@ V **Slow internet** nastavíš, čo sa stane, keď to trvá dlhšie ako 30 sekú
 
 - **Upload every session** – každá hotová fotka ide do albumu eventu (aj AI verzie a nové pozadia).
 - **What to upload** – **Layouts** (hotové fotky), **Single shots** (jednotlivé zábery) alebo **Both**.
-- **New albums are** – **Unlisted** (odporúčané: fotky vidí len ten, kto má odkaz). Pri **Private** sa QR kód hosťom neotvorí.
+- **New albums are** – **Unlisted** (odporúčané: fotky vidí len ten, kto má odkaz).
 - **Folder for event albums** – priečinok na SmugMugu, kam sa albumy ukladajú (prázdne = hlavná úroveň).
 
 Bez internetu sa fotky nestratia – čakajú vo fronte a nahrajú sa samé, keď je internet späť
@@ -98,7 +92,7 @@ Heslo aplikácie: Google účet → *Zabezpečenie* → zapni *Dvojstupňové ov
   - `{event}` – názov eventu,
   - `{count}` – počet fotiek v maili,
   - `{date}` – dátum fotky,
-  - `{link}` – odkaz podľa zdroja QR (SmugMug = album eventu, LUMIA Cloud = stránka fotky, Booth Wi-Fi = bez odkazu).
+  - `{link}` – odkaz podľa zdroja QR (LUMIA Cloud = stránka so všetkými verziami fotky, Booth Wi-Fi = bez odkazu).
 - Riadok s `{link}` sa vynechá, keď odkaz nie je. Fotky sú v maili vždy v prílohe.
 - Pod textom je **náhľad** mailu. Nezabudni **Save**.
 - Veľa fotiek sa rozdelí do viacerých mailov, predmet dostane „(1/3)“, „(2/3)“…
@@ -107,33 +101,10 @@ Hosť napíše adresu na klávesnici na obrazovke:
 
 ![E-mail pre hosťa](images/host-08-email.jpg)
 
-## AI efekty
+## AI efekty a pozadia
 
-AI efekty premenia fotku na iný štýl (komiks, olejomaľba, vlastná scéna…). **Každé použitie stojí peniaze**
-(platí sa poskytovateľovi AI) a trvá od pár sekúnd až do ~2 minút.
-
-1. **AI provider** – vyber **OpenAI GPT Image** alebo **Google Gemini**, vlož **API key** → **Save**.
-   Vyššia kvalita a väčšia veľkosť = drahšie a pomalšie.
-
-   ![AI poskytovateľ](images/admin-ai-provider.jpg)
-
-2. **AI effects → Add effect** – názov (ten uvidí hosť) a popis, čo má AI s fotkou urobiť.
-   Môžeš pridať aj referenčné obrázky (napr. logo).
-3. Hosťom sa ponúknu len **aktívne** efekty.
-
-![AI efekty](images/admin-ai-effects.jpg)
-
-## Pozadia (výmena pozadia)
-
-LUMIA vie vystrihnúť ľudí z fotky a dať ich na iné pozadie – bez internetu.
-
-1. **Backgrounds → + Add Images** – pridaj obrázky pozadí (najlepšie na šírku, aspoň 1920 px).
-2. Hosťom sa ponúknu **aktívne** pozadia.
-3. **Background removal engine** – nástroj na vystrihovanie. Ak nie je nainštalovaný, ťukni
-   **Download & install** (stiahne sa raz, potom funguje bez internetu).
-4. **Test background removal** – skús to na jednej fotke ešte pred eventom.
-
-![Pozadia](images/admin-backgrounds.jpg)
+Majú vlastnú kapitolu: **[AI a pozadia](07-ai-a-pozadia.md)** – príprava na webe, kontrola na boothe, čo vidí hosť
+a čo robiť, keď to nejde.
 
 ## LUMIA Cloud (ak ho používate)
 
