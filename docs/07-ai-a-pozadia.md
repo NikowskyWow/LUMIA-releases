@@ -146,7 +146,7 @@ Polož ich k boothu. Rovnaké čísla vidí hosť aj pri výbere na obrazovke, t
 |---|---|
 | ![Výber štýlu](images/host-10-ai.jpg) | **AI štýly** – hosť vyberie jeden alebo viac štýlov a ťukne **Vytvoriť**. |
 | ![AI sa robí](images/host-14-ai-robi.jpg) | **AI fotka sa robí** – pod fotkou pribudne dlaždica pre každý štýl. Hosť nemusí čakať, môže odísť alebo robiť niečo iné. |
-| ![Tlač vopred](images/host-15-ai-tlac.jpg) | **Tlač vopred** – hosť ťukne na dlaždicu, potom na **Tlač** a počet kusov. Booth AI fotku vytlačí sám, keď bude hotová. |
+| ![Tlač vopred](images/host-15-ai-tlac.jpg) | **Tlač vopred** – hosť ťukne na dlaždicu, potom na **Tlačiť** a počet kusov. Booth AI fotku vytlačí sám, keď bude hotová. |
 | ![AI hotová](images/host-16-ai-hotovo.jpg) | **Hotovo** – AI fotka je medzi verziami. Štandardná fotka ostáva. |
 | ![Výber pozadia](images/host-11-pozadie.jpg) | **Pozadie** – hosť vyberie jedno alebo viac pozadí a ťukne **Použiť**. |
 | ![Nové pozadie](images/host-17-pozadie-hotovo.jpg) | **Nové pozadie** – pribudne ako ďalšia verzia fotky. |

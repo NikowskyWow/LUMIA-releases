@@ -6,18 +6,18 @@
 
 | | |
 |---|---|
-| ![Úvod](images/host-01-start.jpg) | **1. Úvod** – hosť ťukne na obrazovku. Vpravo dole je galéria. |
-| ![Výber layoutu](images/host-02-layout.jpg) | **2. Výber layoutu** – len ak je zapnutých viac layoutov. |
+| ![Úvod](images/host-01-start.jpg) | **1. Úvod** – hosť ťukne na obrazovku. Vpravo dole je galéria, vľavo dole môže byť tlačidlo jazyka. |
+| ![Výber layoutu](images/host-02-layout.jpg) | **2. Výber layoutu** – len ak je zapnutých viac layoutov. Kreslení ľudia ukazujú, kde budú fotky. |
 | ![Záber](images/host-03-zaber.jpg) | **3. Živý obraz** – hostia sa postavia do záberu a ťuknú na veľké tlačidlo. |
-| ![Odpočet](images/host-04-odpocet.jpg) | **4. Odpočet** a fotka. Pri layoute s viacerými fotkami sa opakuje. |
-| ![Schválenie](images/host-05-schvalenie.jpg) | **5. Páči sa vám fotka?** – **Áno** alebo **Znova** (podľa nastavenia *Photo approval*). |
-| ![Výsledok](images/host-06-vysledok.jpg) | **6. Hotová fotka** – tlač, e-mail, QR kód, AI štýly, pozadie. **Hotovo** vráti booth na úvod. |
+| ![Odpočet](images/host-04-odpocet.jpg) | **4. Odpočet** a fotka. Šípka ukazuje, kam sa pozerať (nastavenie *Where is the camera*). Pri layoute s viacerými fotkami sa opakuje. |
+| ![Schválenie](images/host-05-schvalenie.jpg) | **5. Páči sa ti fotka?** – **Áno** alebo **Znova** (podľa nastavenia *Photo approval*). |
+| ![Výsledok](images/host-06-vysledok.jpg) | **6. Hotová fotka** – QR kód je na obrazovke hneď, pod ním **Tlačiť**, e-mail a „Skús viac“ (AI štýly, pozadie). **Hotovo** vráti booth na úvod. |
 
 Na hotovej fotke:
 
-- **QR kód** – hosť si naskenuje a stiahne fotku do mobilu.
+- **QR kód** – hosť ho naskenuje a stiahne si fotku do mobilu. Ťuknutím sa kód zväčší.
+- **Tlačiť** – hosť ťukne na počet kópií, tlačí sa hneď.
 - **E-mail** – hosť napíše adresu, fotky prídu mailom.
-- **Tlač** – počet kópií, tlačí sa hneď.
 - **AI štýly** – hosť vyberie jeden alebo viac štýlov, z každého vznikne AI fotka ako nová verzia (asi 40 sekúnd).
   Nemusí čakať: tlač si môže objednať vopred a cez QR sa k nej dostane aj neskôr.
 - **Pozadie** – hosť vyberie pozadia, ľudia sa vystrihnú a dajú na nové pozadie. Ak je zapnuté **Background automatically**,
@@ -27,10 +27,16 @@ Viac v kapitole [AI a pozadia](07-ai-a-pozadia.md#čo-vidí-hosť).
 
 | | |
 |---|---|
-| ![QR kód](images/host-07-qr.jpg) | ![AI štýly](images/host-10-ai.jpg) |
+| ![Zväčšený QR kód](images/host-07-qr.jpg) | ![AI štýly](images/host-10-ai.jpg) |
 | ![Pozadie](images/host-11-pozadie.jpg) | ![Tlač](images/host-09-tlac.jpg) |
 
-Keď sa obrazovky nikto nedotkne, booth sa sám vráti na úvod (nastavenie *Back to the start*).
+Keď sa obrazovky nikto nedotkne, booth sa sám vráti na úvod (nastavenie *Back to the start*). Posledných 15 sekúnd sa
+odpočítava a hosť môže ťuknúť na **Ešte chvíľu**.
+
+![Návrat na začiatok](images/host-19-navrat.jpg)
+
+Keď sa niečo nepodarí (tlač, e-mail, AI), hosť vidí len jednoduchú vetu, napríklad „Tlač sa nepodarila. Zavolaj obsluhu.“
+Presný dôvod nájdeš v **Admin → Diagnostics**.
 
 ## Galéria
 
@@ -39,7 +45,7 @@ Tlačidlo galérie je na úvodnej obrazovke vpravo dole. Hostia v nej vidia vše
 ![Galéria](images/host-12-galeria.jpg)
 
 - Ťuknutím na fotku sa otvorí rovnaká obrazovka ako po fotení (tlač, e-mail, QR…) so šípkami na ďalšie fotky.
-- **Vybrať** → označ fotky (alebo **Označiť všetko**) → **Poslať e-mailom** – viac fotiek naraz na jednu adresu.
+- **Vybrať** → označ fotky (alebo **Označiť všetko**) → **QR kód**, **Tlač** alebo **E-mail** pre všetky naraz.
 - **✨ s číslom** pri fotke – práve sa pre ňu robí toľko AI fotiek.
 
 ![Výber fotiek v galérii](images/host-13-galeria-vyber.jpg)

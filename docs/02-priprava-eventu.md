@@ -55,12 +55,17 @@ Zmeny sa ukladajú hneď.
 
 - **Countdown** – odpočet pred každou fotkou (3 až 10 s).
 - **Back to the start** – za koľko sekúnd sa booth vráti na úvod, keď sa obrazovky s výsledkom nikto nedotkne.
-- **Gallery goes back after** – kedy sa zatvorí galéria, ktorú hosť nechal otvorenú.
+  Keď je na nej QR kód, čaká o 30 s dlhšie. Posledných 15 s sa hosťovi odpočítava.
+- **Where is the camera** – kde je objektív voči obrazovke (**Above** = nad ňou). Pri tom okraji sa ukáže odpočet
+  a šípka „Pozeraj sem“. **Nastav to na každom boothe**, inak sa hostia budú pozerať vedľa. **Off** = len číslo.
+- **Language button** – tlačidlo na úvodnej obrazovke, ktorým si hosť prepne texty medzi slovenčinou a angličtinou.
+  Po ňom sa booth vráti k jazyku eventu.
 - **Photo approval (✔ / ✖)** – hosť si fotku pozrie a môže ju zopakovať: po každej fotke, na konci alebo vôbec.
 - **Live view goes off after** – keď nikto nestlačí tlačidlo, booth sa vráti na úvod a fotoaparát si oddýchne.
 - **Suggest copies by people** – LUMIA spočíta ľudí na fotke a v tlači ponúkne toľko kópií.
 - **Buttons on a portrait screen** – pri obrazovke na výšku (zrkadlo) môžu byť tlačidlá nad fotkou.
-- **Gallery button** – tlačidlo galérie na úvodnej obrazovke.
+
+Tlačidlo galérie a čas, po ktorom sa galéria zatvorí, sú v **Admin → Gallery**.
 
 ### Čo môžu hostia robiť
 

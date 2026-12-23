@@ -12,7 +12,7 @@ Event: ______________________________ Dátum: ____________ Booth: ____________
 - [ ] Jedno pozadie pre všetkých: **Booth → Background automatically** zapnuté na každom boothe
 - [ ] Vytlačené ukážky AI efektov (**AI effects → Print previews of all active effects**)
 - [ ] **Sharing**: zdroj QR kódu, text e-mailu, **Send test email** prišiel
-- [ ] **Booth**: odpočet, schvaľovanie fotky, čo môžu hostia, **PIN** (zapísaný: ________ )
+- [ ] **Booth**: odpočet, šípka „Pozeraj sem“ mieri na objektív (**Where is the camera**), schvaľovanie fotky, čo môžu hostia, **PIN** (zapísaný: ________ )
 - [ ] Nabité batérie / sieťové adaptéry, USB kábel, papier a páska do tlačiarne, biely papier A4
 
 ## Na mieste
