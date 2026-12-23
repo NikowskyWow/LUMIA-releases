@@ -12,7 +12,8 @@ Všetko nájdeš v **Camera**. Po otvorení stránky sa hneď zapne veľký živ
 1. Fotoaparát napájaj zo siete (adaptér namiesto batérie), ak to ide – na evente vydrží celý večer.
 2. Pripoj ho USB káblom k počítaču a zapni ho.
 3. Volič režimov daj na **M** (manuál).
-4. V **Camera → Camera source** vyber **Canon DSLR**. Hore na náhľade uvidíš model, režim a stav.
+4. V **Technician → Camera → Camera source** má byť vybraný **Canon** (stačí nastaviť raz). Hore na náhľade uvidíš model,
+   režim a stav.
 5. Ak sa fotoaparát nenájde, ťukni **Reconnect** (pozri aj [Keď niečo nejde](06-problemy.md)).
 
 Pod náhľadom vidíš objektív, batériu a počet fotiek, ktoré sa ešte zmestia na kartu.
@@ -34,6 +35,8 @@ Najrýchlejšie nastavenie expozície je jedno ťuknutie:
 
 Hodnoty **Shutter (Tv)**, **Aperture (Av)** a **ISO** meníš šípkami **‹ ›**.
 Ťuknutím na hodnotu v strede sa otvorí zoznam všetkých možností.
+
+**Test photo** urobí jednu fotku s týmito hodnotami a bleskom, aby si videl, či je dosť svetlá. Neuloží sa.
 
 **Kompenzácia expozície** sa ukáže len vtedy, keď volič fotoaparátu nie je na **M** (v režime M nemá význam).
 
@@ -63,6 +66,8 @@ Najpresnejší spôsob, keď je na mieste zvláštne svetlo:
 
 ![Ostrenie](images/admin-camera-ostrenie.jpg)
 
+Spôsob ostrenia (**Focusing**) je v pohľade **Technician**, tlačidlo **Focus the scene** vidíš vždy.
+
 - **Automatic** – LUMIA vyberie sama podľa fotoaparátu (odporúčané).
   - Novšie fotoaparáty (napr. **M50**) ostria pred každou fotkou (**Every shot**).
   - Staršie zrkadlovky (napr. **2000D**, **100D**) majú ostrenie **zamknuté** (**Locked**), lebo ich automatické ostrenie
@@ -76,7 +81,7 @@ Najpresnejší spôsob, keď je na mieste zvláštne svetlo:
 
 ## Webkamera
 
-V **Camera source** vyber **Webcam** a pod tým konkrétnu kameru. Webkamera je náhradné riešenie –
+V **Technician → Camera → Camera source** vyber **Webcam** a pod tým konkrétnu kameru. Webkamera je náhradné riešenie –
 Canon dáva výrazne lepšie fotky.
 
 [← Príprava eventu](02-priprava-eventu.md) · [Ďalej: Zdieľanie a tlač →](04-zdielanie-a-tlac.md)

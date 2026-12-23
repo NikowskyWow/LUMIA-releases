@@ -17,7 +17,7 @@ Pre fotoaparát Canon nič ďalšie inštalovať netreba – stačí ho pripoji�
 
 LUMIA sama **nič nesťahuje ani neinštaluje**. Keď vyjde nová verzia, ponúkne ju a ty rozhodneš, kedy ju nainštaluješ.
 
-- **Updates → Check for updates** – skontroluje, či je nová verzia.
+- **Technician → Updates → Check for updates** – skontroluje, či je nová verzia.
 - Aktualizácia sa stiahne (zvyčajne pár MB) a nainštaluje sa asi za 10 sekúnd.
 - **Update channel**:
   - **Stable** – len overené verzie. Odporúčané pre boothy na akciách.
@@ -31,7 +31,7 @@ LUMIA sama **nič nesťahuje ani neinštaluje**. Keď vyjde nová verzia, ponúk
 
 ## Výkonný režim
 
-**System → Performance → Performance mode** (od verzie 1.8, predvolene zapnuté).
+**Technician → System → Performance mode** (od verzie 1.8, predvolene zapnuté).
 
 Kým LUMIA beží, prepne Windows na **Najvyšší výkon**, aby procesor nespomaľoval kvôli šetreniu energie.
 Pri pomalom procesore sa fotky a AI dlhšie pripravujú a LUMIA občas na chvíľu zamrzne.
@@ -51,7 +51,7 @@ Keď pripravuješ ďalší booth, nemusíš všetko nastavovať znova.
 
 **Na boothe, ktorý je už nastavený:**
 
-1. **System → Export settings → Export…**
+1. **Technician → System → Export settings → Export…**
 2. Zvoľ si heslo (aspoň 6 znakov) a napíš ho 2×. **Heslo si zapamätaj – LUMIA si ho nepamätá.**
 3. Ulož súbor `.lumia` napríklad na USB kľúč.
 
@@ -59,7 +59,7 @@ Keď pripravuješ ďalší booth, nemusíš všetko nastavovať znova.
 
 **Na novom boothe:**
 
-1. **System → Import settings → Import…** a vyber súbor `.lumia`.
+1. **Technician → System → Import settings → Import…** a vyber súbor `.lumia`.
 2. Napíš heslo.
 3. Zaškrtni, čo chceš prevziať (AI, fotoaparát, booth, tlač, zdieľanie a e-mail, SmugMug, posielanie záznamov pre podporu) → **Import**.
    Čo nezaškrtneš, ostane tak, ako bolo.

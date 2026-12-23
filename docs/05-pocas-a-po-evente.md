@@ -36,7 +36,7 @@ odpočítava a hosť môže ťuknúť na **Ešte chvíľu**.
 ![Návrat na začiatok](images/host-19-navrat.jpg)
 
 Keď sa niečo nepodarí (tlač, e-mail, AI), hosť vidí len jednoduchú vetu, napríklad „Tlač sa nepodarila. Zavolaj obsluhu.“
-Presný dôvod nájdeš v **Admin → Diagnostics**.
+Presný dôvod nájdeš v **Technician → Diagnostics**.
 
 ## Galéria
 
@@ -50,22 +50,22 @@ Tlačidlo galérie je na úvodnej obrazovke vpravo dole. Hostia v nej vidia vše
 
 ![Výber fotiek v galérii](images/host-13-galeria-vyber.jpg)
 
-**Mazanie fotiek** môže len obsluha: **Booth → Open gallery (with delete)**.
+**Mazanie fotiek** môže len obsluha: **Guests → Delete photos → Open gallery**.
 
 ## Kontrola počas eventu
 
-Na **Overview** je hore karta aktívneho eventu, ktorá sa mení živo:
+Na **Today** je karta aktívneho eventu, ktorá sa mení živo:
 
-![Overview – maily a SmugMug](images/admin-overview.jpg)
+![Today – maily a SmugMug](images/admin-overview.jpg)
 
 - **E-mails** – koľko mailov je odoslaných, koľko čaká (napr. bez internetu) a koľko zlyhalo.
 - **SmugMug** – koľko fotiek eventu je už na SmugMugu z celkového počtu.
 
-Ťuknutím na kartu sa otvorí podrobný prehľad.
+Ťuknutím na **E-mails** sa pod kartou otvorí zoznam mailov, ťuknutím na **SmugMug** podrobný prehľad nahrávania.
 
 ### Maily hostí
 
-**Sharing → Guests' e-mails** (dole na stránke):
+**Today** → ťukni na kartu **E-mails**:
 
 ![Maily hostí](images/admin-sharing-maily.jpg)
 
@@ -80,7 +80,7 @@ Adresy hostí sa samé zmažú **7 dní** po poslednej fotke eventu.
 
 ### SmugMug
 
-**SmugMug → Active event**:
+**Technician → SmugMug → Active event** (alebo ťukni na kartu SmugMug na Today):
 
 ![Priebeh nahrávania](images/admin-smugmug-priebeh.jpg)
 
@@ -90,14 +90,16 @@ Adresy hostí sa samé zmažú **7 dní** po poslednej fotke eventu.
 
 ## Po evente
 
-1. Na **Overview** skontroluj, že **nič nečaká** – maily aj SmugMug. Ak áno, nechaj booth zapnutý s internetom, kým sa to dokončí.
+1. Na **Today** skontroluj, že **nič nečaká** – maily aj SmugMug. Ak áno, nechaj booth zapnutý s internetom, kým sa to dokončí.
 2. Fotky sú v počítači v priečinku **Obrázky → LUMIA → `RRRR-MM-DD Názov eventu`**
-   (cesta je aj v **System → Photos (backup) → Open folder**):
-   - `1 Finálne` – hotové fotky (layouty), `0001.jpg`, `0002.jpg`… AI verzie ako `0001 AI.jpg`,
+   (cesta je aj v **Technician → System → Photos (backup) → Open folder**):
+   - `1 Final` – hotové fotky (layouty), `0001.jpg`, `0002.jpg`… AI verzie ako `0001 AI.jpg`,
    - `2 Raw` – jednotlivé zábery z fotoaparátu,
    - `3 AI` – AI obrázky,
-   - `4 Pozadie` – fotky s vymeneným pozadím,
-   - `Štatistiky.html` – prehľad eventu (počet sedení, tlačí, mailov…).
+   - `4 Background` – fotky s vymeneným pozadím,
+   - `Statistics.html` – prehľad eventu (počet sedení, tlačí, mailov…).
+
+   Eventy vytvorené pred verziou 1.19 majú názvy po slovensky: `1 Finálne`, `4 Pozadie` a `Štatistiky.html`.
 3. Priečinok skopíruj na zálohu (externý disk) – LUMIA nič neprepisuje ani nemaže.
 
 [← Zdieľanie a tlač](04-zdielanie-a-tlac.md) · [Ďalej: Keď niečo nejde →](06-problemy.md)

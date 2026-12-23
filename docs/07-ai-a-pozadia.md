@@ -2,8 +2,6 @@
 
 [← Obsah](README.md)
 
-> Kapitola platí pre LUMIA **1.14** a novšiu.
-
 - **AI fotka** – AI premení štandardnú fotku na iný štýl alebo scénu (komiks, olejomaľba, zimný les…).
 - **Pozadie** – LUMIA vystrihne ľudí z fotky a dá ich na iné pozadie. Ľudia sa nemenia.
 
@@ -21,7 +19,7 @@ Pri layoute s viacerými fotkami vznikne AI fotka z každej z nich: layout so 4 
 ## Čo treba mať pripravené
 
 - Booth je **spárovaný** s LUMIA Cloud a beží na ňom event z webu
-  (**LUMIA Cloud → Use on this booth**, pozri [Zdieľanie a tlač](04-zdielanie-a-tlac.md#lumia-cloud-ak-ho-používate)).
+  (**Event → Use this event**, pozri [Zdieľanie a tlač](04-zdielanie-a-tlac.md#lumia-cloud-ak-ho-používate)).
 - Na mieste je **internet**.
 
 API kľúče na booth písať nemusíš. Sú na serveri a booth si ich po spárovaní prevezme ako zálohu.
@@ -107,7 +105,7 @@ Nižšie je **Background removal** – ako presne sa ľudia vystrihujú. Bežne 
 Ak má mať každá fotka to isté pozadie a hosť si nemá vyberať:
 
 1. Na webe nechaj zapnuté **presne jedno** pozadie.
-2. Na boothe zapni **Booth → What guests can do → Background automatically**. Nastavuje sa na **každom boothe** zvlášť.
+2. Na boothe zapni **Guests → What guests can do → Background automatically**. Nastavuje sa na **každom boothe** zvlášť.
 
 ![Pozadie automaticky](images/admin-booth-pozadie-auto.jpg)
 
@@ -118,16 +116,16 @@ Ak má mať každá fotka to isté pozadie a hosť si nemá vyberať:
 
 ## Kontrola na boothe
 
-**AI effects** – hore má byť modrá poznámka, že efekty sú z LUMIA Cloud, a veta *AI pictures are made through LUMIA Cloud*:
+**Technician → AI** – hore má byť modrá poznámka, že efekty sú z LUMIA Cloud, a veta *AI pictures are made through LUMIA Cloud*:
 
 ![AI efekty na boothe](images/admin-ai-effects.jpg)
 
-**Backgrounds → Test Background Removal** – v riadku **1** (Leonardo.Ai via LUMIA Cloud) má svietiť zelená bodka.
+**Technician → Backgrounds → Test Background Removal** – v riadku **1** (Leonardo.Ai via LUMIA Cloud) má svietiť zelená bodka.
 Riadok **2** je záloha bez internetu. **Pick test photo** vyskúša vystrihnutie na jednej fotke (platené).
 
 ![Pozadia na boothe](images/admin-backgrounds.jpg)
 
-**Overview** – riadky **AI effects** a **Background change** majú byť zelené.
+**Today** – riadky **AI effects** a **Background change** majú byť zelené.
 
 Potom sprav jedno skúšobné sedenie: fotka → AI štýl → pozadie → QR v mobile.
 
@@ -135,7 +133,7 @@ Potom sprav jedno skúšobné sedenie: fotka → AI štýl → pozadie → QR v 
 
 ### Vytlačené menu efektov
 
-**AI effects → Print previews of all active effects** vytlačí každú ukážku na celý papier s číslom v rohu.
+**Technician → AI → Print previews of all active effects** vytlačí každú ukážku na celý papier s číslom v rohu.
 Polož ich k boothu. Rovnaké čísla vidí hosť aj pri výbere na obrazovke, takže stačí povedať „chceme dvojku“.
 
 ![Vytlačené ukážky](images/admin-ai-ukazky-tlac.jpg)
@@ -164,17 +162,17 @@ QR vedie na jednu stránku so všetkými verziami fotky. Hosť ho môže naskeno
 ## Keď niečo nejde
 
 **Hosť nevidí AI štýly alebo Pozadie**
-- **Booth → What guests can do**: sú zapnuté **AI effects** a **Change background**? Pri evente z webu to nastav na webe
+- **Guests → What guests can do**: sú zapnuté **AI effects** a **Change background**? Pri evente z webu to nastav na webe
   v **Setup → Guest flow** a pošli na booth.
 - Je zapnutý aspoň jeden efekt alebo pozadie a bolo kliknuté **Send to booths**?
-- **Overview → LUMIA Cloud**: je booth **Online** a event prepojený (*event linked*)?
+- **Today**, riadok **LUMIA Cloud**: je booth **Online** a event prepojený (*event linked*)?
 
 **AI trvá dlho**
 - Bežne je to asi 40 sekúnd. Po minúte hosť vidí „AI dnes trvá dlhšie ako zvyčajne…“. Netreba nič robiť ani spúšťať to
   znova, druhý pokus by sa platil tiež.
 
 **„Čakám na internet…“**
-- Booth čaká na internet najviac minútu a fotku pošle znova sám. Skontroluj pripojenie: **Overview → Test internet**.
+- Booth čaká na internet najviac minútu a fotku pošle znova sám. Skontroluj pripojenie: **Today → Test internet**.
 
 **AI sa nepodarila (dlaždica s ⚠)**
 - Vypadol internet na dlhšie alebo AI fotku odmietla. Najčastejšie odmietne príliš odhalené alebo násilné zábery
@@ -198,17 +196,17 @@ QR vedie na jednu stránku so všetkými verziami fotky. Hosť ho môže naskeno
 
 Pri evente vytvorenom len na boothe sa AI nastavuje priamo tam:
 
-1. **AI provider** – vyber **OpenAI GPT Image** alebo **Google Nano Banana 3**, vlož **API key** a ťukni **Save**.
-2. **AI effects → Add effect** – názov, prompt, prípadne referenčné obrázky a ukážka pre hostí.
+1. **Technician → AI → How AI pictures are made** – vyber **OpenAI GPT Image** alebo **Google Nano Banana 3** a vlož **API key**.
+2. Na tej istej stránke hore **Add effect** – názov, prompt, prípadne referenčné obrázky a ukážka pre hostí.
 
-Pri evente z webu je model a kvalita na tejto stránke len na pozretie. Kľúč booth použije ako zálohu,
+Pri evente z webu je model a kvalita len na pozretie. Kľúč booth použije ako zálohu,
 keď AI nevie spraviť server:
 
-![AI provider pri evente z webu](images/admin-ai-provider.jpg)
+![Ako sa robia AI fotky pri evente z webu](images/admin-ai-provider.jpg)
 
 ### Pozadia bez internetu
 
-**Backgrounds → Background removal engine** – offline doplnok, ktorý vystrihuje priamo v počítači. Je pomalší a pri vlasoch
+**Technician → Backgrounds → Offline background removal** – offline doplnok, ktorý vystrihuje priamo v počítači. Je pomalší a pri vlasoch
 menej presný, ale funguje bez internetu a zadarmo.
 
 - **Download & install** ho stiahne raz. Je veľký, sprav to doma na dobrom internete, nie na evente.

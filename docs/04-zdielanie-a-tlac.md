@@ -6,22 +6,23 @@
 
 ![Tlačiareň](images/admin-printing.jpg)
 
-1. **Printing → Printer** – vyber tlačiareň (napr. Mitsubishi CP70D) → **Save**.
+1. **Printing → Printer** – vyber tlačiareň (napr. Mitsubishi CP70D). Uloží sa hneď.
 2. **Paper** ukáže papier, ktorý má tlačiareň nastavený vo Windows (napr. `10x15` alebo `13x18`).
    Prvé načítanie môže trvať aj pol minúty.
 3. Papier sa mení **vo Windows**: *Nastavenia → Tlačiarne a skenery → tlačiareň → Predvoľby tlače*.
-   Potom v LUMIA ťukni **↺**.
+   Potom v LUMIA ťukni **Read again**.
+4. **Test print** – vytlačí jeden skúšobný hárok. Čierny rámik musí byť celý.
 
 LUMIA tlačí layout presne na celý papier. Layout na šírku sa na papier na výšku automaticky otočí.
 
 Hosť pri tlači ťukne na počet kópií (1–5 sa vytlačí hneď, **6+** otvorí výber väčšieho počtu).
-Ak je zapnuté **Suggest copies by people** (Booth), LUMIA označí počet podľa ľudí na fotke.
+Ak je zapnuté **Suggest copies by people** (Technician → Guests), LUMIA označí počet podľa ľudí na fotke.
 
 ![Tlač pre hosťa](images/host-09-tlac.jpg)
 
 ## QR kód pre hostí
 
-V **Sharing → QR code for guests** vyberieš, kam vedie QR kód:
+V **Technician → Sharing → QR code for guests** vyberieš, kam vedie QR kód:
 
 ![QR kód](images/admin-sharing-qr.jpg)
 
@@ -36,8 +37,10 @@ SmugMug už zdrojom QR kódu nie je. Ostáva ako záloha eventu a galéria pre k
 
 ### Booth Wi-Fi
 
+Nastavenia Wi-Fi sú na stránke Sharing úplne dole a ukážu sa, len keď je vybraný zdroj **Booth Wi-Fi (backup)**.
+
 - Vyplň **Network name (SSID)** a **Password** Wi-Fi siete boothu (alebo ťukni **↻ Read from Windows**,
-  ak používaš mobilný hotspot Windows) → **Save**.
+  ak používaš mobilný hotspot Windows).
 - **▶ Start hotspot** zapne hotspot Windows.
 - **🛡 Allow firewall access** – jednorazovo povolí telefónom pripojiť sa k boothu. Windows sa opýta na povolenie
   správcu – potvrď ho.
@@ -49,7 +52,7 @@ SmugMug už zdrojom QR kódu nie je. Ostáva ako záloha eventu a galéria pre k
 ### Prihlásenie (raz na boothe)
 
 1. Na [smugmug.com](https://www.smugmug.com) → *Account → API keys* si vytvor API kľúč (alebo použi existujúci).
-2. V LUMIA **SmugMug** vyplň **API key** a **API secret**.
+2. V LUMIA **Technician → SmugMug** vyplň **API key** a **API secret**.
 3. **Sign in with SmugMug** → otvorí sa prehliadač → schváľ prístup → vráť sa do LUMIA.
    Zobrazí sa **Signed in as …**. Tlačidlo **Test** overí spojenie.
 
@@ -64,6 +67,8 @@ Bez internetu sa fotky nestratia – čakajú vo fronte a nahrajú sa samé, ke�
 (aj po reštarte počítača). Priebeh nahrávania je v kapitole [Počas a po evente](05-pocas-a-po-evente.md).
 
 ## E-mail
+
+Všetko je v **Technician → Sharing**.
 
 ### Pripojenie e-mailu (SMTP)
 
@@ -81,7 +86,7 @@ Príklad pre **Gmail**:
 
 Heslo aplikácie: Google účet → *Zabezpečenie* → zapni *Dvojstupňové overenie* → *Heslá aplikácií* → vytvor nové a skopíruj ho sem.
 
-Ťukni **Save** (dole na stránke) a potom **Send test email** – príde ti skúšobný mail.
+Potom ťukni **Send test e-mail** – príde ti skúšobný mail.
 
 ### Text mailu pre hostí
 
@@ -94,7 +99,7 @@ Heslo aplikácie: Google účet → *Zabezpečenie* → zapni *Dvojstupňové ov
   - `{date}` – dátum fotky,
   - `{link}` – odkaz podľa zdroja QR (LUMIA Cloud = stránka so všetkými verziami fotky, Booth Wi-Fi = bez odkazu).
 - Riadok s `{link}` sa vynechá, keď odkaz nie je. Fotky sú v maili vždy v prílohe.
-- Pod textom je **náhľad** mailu. Nezabudni **Save**.
+- Pod textom je **náhľad** mailu.
 - Veľa fotiek sa rozdelí do viacerých mailov, predmet dostane „(1/3)“, „(2/3)“…
 
 Hosť napíše adresu na klávesnici na obrazovke:
@@ -108,7 +113,7 @@ a čo robiť, keď to nejde.
 
 ## LUMIA Cloud (ak ho používate)
 
-**LUMIA Cloud → Pair this booth** – v LUMIA Cloud otvor *Booths → Pair a booth* a kód napíš sem → **Pair**.
-Potom v zozname eventov zo servera ťukni pri správnom evente **Use on this booth**.
+**Technician → LUMIA Cloud → Pair this booth** – na webe otvor *Booths → Pair a booth* a kód napíš sem → **Pair**.
+Potom na stránke **Event** ťukni pri správnom evente **Use this event**.
 
 [← Fotoaparát](03-fotoaparat.md) · [Ďalej: Počas a po evente →](05-pocas-a-po-evente.md)
